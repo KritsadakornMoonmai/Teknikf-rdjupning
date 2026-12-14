@@ -7,7 +7,7 @@ cycler==0.12.1
 Flask==3.1.0
 Flask-Cors==5.0.0
 Flask-RESTful==0.3.10
-fonttools==4.55.3
+fonttools==4.60.2
 imbalanced-learn==0.13.0
 imblearn==0.0
 itsdangerous==2.2.0
